@@ -10,3 +10,5 @@ research_agent = Agent(
 
 # 親エージェントに子エージェントを直接渡す
 orchestrator = Agent(tools=[research_agent])
+
+orchestrator("こんにちは")

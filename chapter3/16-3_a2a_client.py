@@ -7,7 +7,7 @@ from strands_tools.a2a_client import A2AClientToolProvider
 provider = A2AClientToolProvider(known_agent_urls=["http://localhost:9000"])
 
 # サーバーエージェントを利用できるクライアントエージェントを作成
-agent = Agent(tools=provider.tools)
+agent = Agent(tools=[provider.tools])
 
 
 async def main():

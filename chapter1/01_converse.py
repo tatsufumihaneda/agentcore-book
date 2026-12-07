@@ -10,11 +10,12 @@ response = client.converse(
         {
             "role": "user",
             "content": [
-                {"text": "こんにちは"},  # 送信プロンプト
+                {"text": "ちょっと聞いて"},  # 送信プロンプト
             ],
         },
     ],
 )
 
 # テキストのみをコンソールに出力
-print(response["output"]["message"]["content"][0]["text"])
+#print(response["output"]["message"]["content"][0]["text"])
+print(response["output"])

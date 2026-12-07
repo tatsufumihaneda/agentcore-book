@@ -1,3 +1,5 @@
+import json
+
 from strands import Agent
 from strands_evals import Case, Experiment
 from strands_evals.evaluators import OutputEvaluator
@@ -26,4 +28,7 @@ experiment = Experiment[str, str](
     cases=test_cases, evaluators=[evaluator]
 )
 reports = experiment.run_evaluations(get_response)
-print(reports[0].to_dict())
+print(json.dumps(
+    reports[0].to_dict(),
+    ensure_ascii=False,
+))

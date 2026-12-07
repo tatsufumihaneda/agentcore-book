@@ -19,3 +19,5 @@ result = agent(
 translation: Translation = result.structured_output
 print(translation.language)  # French
 print(translation.result)  # Aujourd'hui, c'est un beau temps.
+print("---------------")
+print(result)
